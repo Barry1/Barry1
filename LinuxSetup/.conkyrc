@@ -93,7 +93,8 @@ ${voffset -1}${goto 32}${color2}${top name 5}${color}${font Liberation Sans:styl
 #############
 # - PROCN - #
 #############
-${execpi 1 ps -eo comm,pid,ni,pcpu,pmem --sort=-pcpu | head -n 6 | tail -n 5 | awk '{printf "${voffset -1}${goto 32}%-14s %6s %3s %5s %5s\n", $1, $2, $3, $4, $5}'}
+#${execpi 1 ps -eo comm,pid,ni,pcpu,pmem --sort=-pcpu | head -n 6 | tail -n 5 | awk '{printf "${voffset -1}${goto 32}%-14s %6s %3s %5s %5s\n", $1, $2, $3, $4, $5}'}
+${execpi 1 ps h -eo comm,pid,nice,pcpu,pmem --sort=-pcpu | head -n 5| awk '{printf "${voffset -1}${goto 32}%-14s %6s %3s %5s %5s\n", $1, $2, $3, $4, $5}'}
 #############
 # - CLOCK - #
 #############
