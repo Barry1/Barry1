@@ -27,6 +27,7 @@ manualinstall() {
 		mdformat-frontmatter \
 		mdformat-gfm \
 		mdformat-gfm-alerts \
+		mdformat-pyproject \
 		mdformat-ruff \
 		mdformat-simple-breaks \
 		mdformat-tables \
