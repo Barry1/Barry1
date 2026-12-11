@@ -91,6 +91,11 @@ ${voffset -1}${goto 32}${color2}${top name 3}${color}${font Liberation Sans:styl
 ${voffset -1}${goto 32}${color2}${top name 4}${color}${font Liberation Sans:style=Bold:size=8}${color1} ${goto 126}${top cpu 4}${alignr }${top mem 4}${color}${font}
 ${voffset -1}${goto 32}${color2}${top name 5}${color}${font Liberation Sans:style=Bold:size=8}${color1} ${goto 126}${top cpu 5}${alignr }${top mem 5}${color}${font}
 #############
+# - PROCN - #
+#############
+#${execpi 1 ps -eo comm,pid,ni,pcpu,pmem --sort=-pcpu | head -n 6 | tail -n 5 | awk '{printf "${voffset -1}${goto 32}%-14s %6s %3s %5s %5s\n", $1, $2, $3, $4, $5}'}
+${execpi 1 ps h -eo comm,pid,nice,pcpu,pmem --sort=-pcpu | head -n 5| awk '{printf "${voffset -1}${goto 32}%-14s %6s %3s %5s %5s\n", $1, $2, $3, $4, $5}'}
+#############
 # - CLOCK - #
 #############
 ${voffset 4}${font Liberation Sans:style=Bold:size=8}DATUM $stippled_hr${font}
