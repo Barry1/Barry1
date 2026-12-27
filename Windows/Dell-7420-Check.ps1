@@ -3,6 +3,8 @@
 # on the Desktop. Changes nothing on the system except writing the two reports.
 # No serial numbers / service tags are recorded.
 
+# powershell -ExecutionPolicy Bypass -File .\Dell-7420-Check.ps1
+
 $ErrorActionPreference = 'Continue'
 $desktop = [Environment]::GetFolderPath('Desktop')
 $outFile = Join-Path $desktop 'Dell-7420-Check-Ergebnis.txt'
