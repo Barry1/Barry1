@@ -20,19 +20,21 @@ manualinstall() {
 	pipx install mbake
 	pipx install mdformat
 	pipx inject mdformat \
-	    mdformat-beautysh \
-		mdformat-deflist \
-		mdformat-dollarmath \
+        	mdformat-beautysh \
+		mdformat-config \
 		mdformat-footnote \
-		mdformat-frontmatter \
 		mdformat-gfm \
 		mdformat-gfm-alerts \
+		mdformat-mkdocs \
 		mdformat-pyproject \
 		mdformat-ruff \
 		mdformat-simple-breaks \
 		mdformat-tables \
 		mdformat-toc \
 		git+https://github.com/Barry1/mdformat-vba
+		#mdformat-deflist \
+		#mdformat-dollarmath \
+		#mdformat-frontmatter \
 	pipx install monkeytype
 	pipx install mypy
 	pipx inject mypy types-psutil
